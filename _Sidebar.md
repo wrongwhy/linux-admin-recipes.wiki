@@ -1,5 +1,5 @@
 # TOC
 
-* [Home](./Home.md)
+* [Home](./Home)
 * Startup
-  * [Forgot Root Password](Forgot-Root-Password.md)
+  * [Forgot Root Password](./Forgot-Root-Password)
