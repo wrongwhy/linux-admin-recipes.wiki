@@ -7,4 +7,4 @@
 * Configuration
   * [Network Info](./Network)
   * [NTP](./Ntp)
-  * [Chrony](.Chrony)
+  * [Chrony](./Chrony)
