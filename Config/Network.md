@@ -19,3 +19,36 @@ DNS2=xxx.xx.xx.xxx
 Note that `IPADDR` is a bit different than the others in that it's abbreviated.  Also note that the hostname isn't set in this file.
 
 Setting the hostname involves editing `/etc/hostname`
+
+Setting a host "nickname" (shown at the prompt in place of the hostname) involves editing the file /etc/profile.d/prompt.sh
+
+```sh
+sudo vi /etc/profile.d/prompt.sh
+:i
+export NICKNAME=myalias
+:wq
+```
+
+Open the /etc/bashrc (Red Hat) or /etc/bash.bashrc (Debian/Ubuntu) file in your favorite text editor (such as vim or nano). You need to use sudo with the editor command because /etc/bashrc and /etc/bash.bashrc are owned by root.
+
+Edit the file and change the shell prompt variable (PS1) to display your nickname instead of the hostname. Find the following line that sets the shell prompt in /etc/bashrc or /etc/bash.bashrc (several surrounding lines are shown below for context; look for the line that starts with [ "$PS1"):
+
+```sh
+  # Turn on checkwinsize
+  shopt -s checkwinsize
+  [ "$PS1" = "\\s-\\v\\\$ " ] && PS1="[\u@\h \W]\\$ "
+  # You might want to have e.g. tty in prompt (e.g. more virtual machines)
+  # and console windows
+```
+
+Change the \h (the symbol for hostname) in that line to the value of the NICKNAME variable.
+
+```sh
+  # Turn on checkwinsize
+  shopt -s checkwinsize
+  [ "$PS1" = "\\s-\\v\\\$ " ] && PS1="[\u@ $NICKNAME \W]\\$ "
+  # You might want to have e.g. tty in prompt (e.g. more virtual machines)
+  # and console windows
+```
+
+logout and login again to see the change
