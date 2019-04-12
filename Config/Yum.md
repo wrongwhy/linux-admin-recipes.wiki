@@ -14,7 +14,7 @@ Yum repositories commonly provide their own .repo file. To add such a repository
 yum-config-manager --add-repo repository_url
 ```
 
-## Examle repo file
+## Example repo file
 
 ```sh
 [epel]
