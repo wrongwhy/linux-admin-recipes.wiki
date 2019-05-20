@@ -11,3 +11,6 @@
   * [Chrony](./Chrony)
 * LVM
   * [Extend LV](./Extend_Logical_Volume)
+  * [Create Volume Group](./Create_Volume_Group)
+* Files
+  * [TAR](./Tar)
