@@ -3,6 +3,7 @@
 * [Home](./Home)
 * Startup
   * [Grub Is a Mess](./Grub-Is-A-Mess)
+  * [SELinux Startup Issue](./Selinux-Startup)
   * [Forgot Root Password](./Forgot-Root-Password)
 * Configuration
   * [Network Info](./Network)
