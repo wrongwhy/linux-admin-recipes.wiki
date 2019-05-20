@@ -1,6 +1,6 @@
 # Network
 
-You can edit the network configuration stuff using the network applet in the graphic shell. You can also edit it from the command line (of course).
+You can edit the network configuration stuff using the network applet in the graphic shell. You can also edit it from the command line (of course).  There is a useful website about this at [yolinux.com](http://www.yolinux.com/TUTORIALS/LinuxTutorialNetworking.html)
 
 To edit your network settings from the command line - while bypassing the tool `nmcli` you can go straight to the cfg file for your network adapter.
 
