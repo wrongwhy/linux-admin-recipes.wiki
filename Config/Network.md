@@ -18,7 +18,7 @@ DNS2=xxx.xx.xx.xxx
 
 Note that `IPADDR` is a bit different than the others in that it's abbreviated.  Also note that the hostname isn't set in this file.
 
-Setting the hostname involves editing `/etc/hostname`
+Setting the hostname involves editing `/etc/hostname` - or even better, use `hostnamectl set-hostname NAME`
 
 Setting a host "nickname" (shown at the prompt in place of the hostname) involves editing the file /etc/profile.d/prompt.sh
 
@@ -51,4 +51,4 @@ Change the \h (the symbol for hostname) in that line to the value of the NICKNAM
   # and console windows
 ```
 
-logout and login again to see the change
+logout and login again to see the change.  Even better **REBOOT** to make sure everything "sticks" and you didn't break anything.
