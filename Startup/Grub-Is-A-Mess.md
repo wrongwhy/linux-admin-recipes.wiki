@@ -22,7 +22,7 @@ The easiest option is to delete the `BAD` then hit &lt;tab&gt; which gives you s
 initrd16 /initramfs-3.10.0-327.e17.x86_64.img
 ```
 
-Once that is set you can hit `ctrl+x` to exit the grub editor and startup the system.  If that one doesn't work, delete more of the initramfs text (everything after initramfs) and &lt;tab&gt and you might see a recovery initramfs option.  Try that one.
+Once that is set you can hit `ctrl+x` to exit the grub editor and startup the system.  If that one doesn't work, delete more of the initramfs text (everything after initramfs) and &lt;tab&gt; and you might see a recovery initramfs option.  Try that one.
 
 After you've gotten the system to boot you need to fix the grub config
 
