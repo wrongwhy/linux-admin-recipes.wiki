@@ -1,5 +1,8 @@
 # Access Control Lists
 
+Two primary ACL commands; `getfacl` and `setfacl`  use arg: `-m` on `setfacl` to modify the ACL on a file/directory.  If you want to pass in the ACL info from a file use `-M`.  Use `-x` instead of `-m` to delete an ACL.
+
+
 ## User
 
 * User with rwX on a directory but no x on the directories files:
