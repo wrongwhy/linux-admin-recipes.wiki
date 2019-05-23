@@ -3,17 +3,17 @@
 ## Want to just "tar" a file of the /usr/log directory?
 
 ```sh
-tar -cvf FILENAME.tar /usr/log
+tar cf FILENAME.tar /usr/log
 ```
 
 ## Want to create a tar.gzip file of the /usr/log directory?
 
 ```sh
-tar -cvfz FILENAME.tar.gz /usr/log
+tar cfz FILENAME.tar.gz /usr/log
 ```
 
 ## Want to create a tar.bzip2 file of the /usr/log directory?
 
 ```sh
-tar cvfj FILENAME.tar.bz2 /usr/log
+tar cfj FILENAME.tar.bz2 /usr/log
 ```
