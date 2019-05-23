@@ -16,8 +16,8 @@
   * [Mounting](./Mount)
   * [Link](./Linking)
   * [TAR](./Tar)
-  * [Grep](.Grep)
-  * [SMB](.SMB)
+  * [Grep](./Grep)
+  * [SMB](./SMB)
 * Users & Groups
   * [User](./User)
   * [Ldap & Automount](./Ldap)
