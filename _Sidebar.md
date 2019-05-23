@@ -12,7 +12,9 @@
 * LVM
   * [Extend LV](./Extend_Logical_Volume)
   * [Create Volume Group](./Create_Volume_Group)
-* Files
+* Filesystem
+  * [Mounting](./Mount)
+  * [Link](./Linking)
   * [TAR](./Tar)
 * Users & Groups
   * [User](./User)
