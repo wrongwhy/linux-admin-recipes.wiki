@@ -79,7 +79,7 @@ vi /etc/auto.master.d/shares.autofs
 :wq
 ```
 
-* edit auto.shares
+* edit auto.shares (using `&` providing all the directories under the shares directory)
 
 ```sh
 vi /etc/auto.shares
@@ -96,5 +96,17 @@ cd /shares/docs
 echo hello > test.txt
 cat test.txt
 ```
+
+### Indirect Automounting of a LDAP Users Home Directory
+
+yum install autofs* -y
+vi /etc/auto.master
+:i
+/home/guests /etc/auto.misc
+:wq
+vi /etc/auto.misc
+ldapuserX -rw,vers=3 classroom.example.com
+
+
 
 **REBOOT** to make sure everything works and you didn't munge the system.
