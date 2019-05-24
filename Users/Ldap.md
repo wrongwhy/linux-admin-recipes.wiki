@@ -101,9 +101,9 @@ cat test.txt
 
 ```sh
 yum install autofs* -y
-vi /etc/auto.master
+vi /etc/auto.master.d/home.autofs
 :i
-/home/guests /etc/auto.misc
+/home/guests /etc/auto.home
 :wq
 vi /etc/auto.misc
 ldapuserX -rw,vers=3 classroom.example.com
