@@ -107,6 +107,9 @@ vi /etc/auto.master.d/home.autofs
 :wq
 vi /etc/auto.misc
 ldapuserX -rw,vers=3 classroom.example.com
+:wq
+systemctl restart autofs
+systemctl enable autofs
 ```
 
 
