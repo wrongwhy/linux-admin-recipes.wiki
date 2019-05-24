@@ -105,8 +105,8 @@ vi /etc/auto.master.d/home.autofs
 :i
 /home/guests /etc/auto.home
 :wq
-vi /etc/auto.misc
-ldapuserX -rw,vers=3 classroom.example.com:/home/users/ldapuserX
+vi /etc/auto.home
+* -rw,vers=3 classroom.example.com:/home/users/&
 :wq
 systemctl restart autofs
 systemctl enable autofs
