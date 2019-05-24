@@ -99,6 +99,7 @@ cat test.txt
 
 ### Indirect Automounting of a LDAP Users Home Directory
 
+```sh
 yum install autofs* -y
 vi /etc/auto.master
 :i
@@ -106,7 +107,7 @@ vi /etc/auto.master
 :wq
 vi /etc/auto.misc
 ldapuserX -rw,vers=3 classroom.example.com
-
+```
 
 
 **REBOOT** to make sure everything works and you didn't munge the system.
